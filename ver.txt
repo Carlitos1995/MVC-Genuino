@@ -1,0 +1,94 @@
+
+
+--------------Aula04-------------
+use App\teste;
+
+$teste = new teste();
+
+
+--------echo "oi";
+
+
+---------------Aula06------------------
+  echo DIRIMG;
+?>
+
+<img src="<?php echo DIRIMG."casa.jpg" ?>" alt=""/>
+
+
+-----------
+
+use Src\Traits\TraitUrlParser;
+
+class Teste{
+
+	use TraitUrlParser;
+
+	public function __construct()
+	{   
+		
+		$url=$this->parseUrl();
+		var_dump($url);
+	}
+}
+
+
+
+----------------------------------
+
+
+
+//echo "oi";
+		$RotaController=$this->getRota();
+		$Names="App\\controllers\\{$$RotaController}";
+		$this->Obj= new $Names;
+
+$new=new Teste();
+
+-------------------------------------
+use Src\Classes\ClassRoutes;
+
+$new= new ClassRoutes();
+$teste = $new->getRota();
+var_dump($testa);
+
+------------------------------
+
+Teste da Aula 7.
+
+use Src\Classes\ClassRoutes;
+
+//use App\controllers\ControllerSitemap;
+class Teste extends ClassRoutes{
+	public function __construct(){
+		$v=$this->getRota();
+		var_dump($v);
+	}
+}
+ new Teste();
+
+
+ ;;;;;;;;;;;;;;;;;;;;;;
+
+ verificar-----------
+
+ http://localhost/projecto/carro/valorCarro/veiculos/1
+
+
+ public function valorCarro($Tipo, $Motor){
+
+		if(($Tipo == 'veiculos' && $Motor =='1'){
+			$Valor = '1000,00' ;
+		}elseif($Tipo == 'veiculos'  && $Motor =='2'){
+			$Valor = '2000,00';
+		}elseif($Tipo == 'caminhao' && $Motor =='1'){
+			$Valor = '5000,00';
+		}elseif($Tipo == 'caminhao' && $Motor =='2'){
+			$Valor = '59000,00';
+		}
+		echo "O tipo de carro é {$Tipo} com motor{$Motor} e o seu valor é {$Valor}";
+
+	-----------------------------
+
+
+	
